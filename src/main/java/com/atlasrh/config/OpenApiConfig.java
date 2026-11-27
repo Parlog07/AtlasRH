@@ -17,7 +17,7 @@ public class OpenApiConfig {
                         .description("Documentation complète de l'API REST de gestion des ressources humaines")
                         .version("v1.0")
                         .contact(new Contact()
-                                .name("Abdellah")
-                                .email("abdellah@test.com")));
+                                .name("Ayoub")
+                                .email("ayoub@test.com")));
     }
 }
