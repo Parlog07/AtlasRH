@@ -9,7 +9,7 @@ import com.atlasrh.exception.BusinessException;
 import com.atlasrh.mapper.ContractMapper;
 import com.atlasrh.repository.ContractRepository;
 import com.atlasrh.repository.EmployeeRepository;
-import com.atlasrh.service.impl.ContractServiceImpl;
+import com.atlasrh.impl.ContractServiceImpl;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;

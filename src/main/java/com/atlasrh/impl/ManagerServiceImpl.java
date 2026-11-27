@@ -1,4 +1,4 @@
-package com.atlasrh.service.impl;
+package com.atlasrh.impl;
 
 import com.atlasrh.dto.request.LeaveDecisionRequestDTO;
 import com.atlasrh.dto.response.LeaveRequestResponseDTO;
@@ -9,7 +9,6 @@ import com.atlasrh.exception.ResourceNotFoundException;
 import com.atlasrh.mapper.LeaveRequestMapper;
 import com.atlasrh.repository.EmployeeRepository;
 import com.atlasrh.repository.LeaveRequestRepository;
-import com.atlasrh.service.ManagerService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;

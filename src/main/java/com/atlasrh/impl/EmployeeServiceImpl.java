@@ -1,4 +1,4 @@
-package com.atlasrh.service.impl;
+package com.atlasrh.impl;
 
 import com.atlasrh.dto.request.EmployeeRequestDTO;
 import com.atlasrh.dto.response.EmployeeResponseDTO;
@@ -9,7 +9,7 @@ import com.atlasrh.exception.ResourceNotFoundException;
 import com.atlasrh.mapper.EmployeeMapper;
 import com.atlasrh.repository.DepartmentRepository;
 import com.atlasrh.repository.EmployeeRepository;
-import com.atlasrh.service.EmployeeService;
+import com.atlasrh.EmployeeService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;

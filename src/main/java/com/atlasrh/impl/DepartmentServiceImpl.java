@@ -1,4 +1,4 @@
-package com.atlasrh.service.impl;
+package com.atlasrh.impl;
 
 import org.springframework.stereotype.Service;
 
@@ -9,7 +9,7 @@ import com.atlasrh.exception.BusinessException;
 import com.atlasrh.exception.ResourceNotFoundException;
 import com.atlasrh.mapper.DepartmentMapper;
 import com.atlasrh.repository.DepartmentRepository;
-import com.atlasrh.service.DepartmentService;
+import com.atlasrh.DepartmentService;
 
 import lombok.RequiredArgsConstructor;
 import org.springframework.transaction.annotation.Transactional;

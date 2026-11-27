@@ -1,4 +1,4 @@
-package com.atlasrh.service.impl;
+package com.atlasrh.impl;
 
 import com.atlasrh.dto.request.LeaveRequestCreateDTO;
 import com.atlasrh.dto.response.EmployeeSeniorityResponseDTO;
@@ -14,7 +14,7 @@ import com.atlasrh.mapper.LeaveRequestMapper;
 import com.atlasrh.repository.EmployeeRepository;
 import com.atlasrh.repository.LeaveRequestRepository;
 import com.atlasrh.repository.LeaveTypeRepository;
-import com.atlasrh.service.EmployeeLeaveService;
+import com.atlasrh.EmployeeLeaveService;
 import com.atlasrh.util.DateUtils;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;

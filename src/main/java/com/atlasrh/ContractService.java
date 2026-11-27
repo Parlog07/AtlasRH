@@ -1,4 +1,4 @@
-package com.atlasrh.service;
+package com.atlasrh;
 
 import com.atlasrh.dto.request.ContractRequestDTO;
 import com.atlasrh.dto.response.ContractResponseDTO;

@@ -3,8 +3,7 @@ package com.atlasrh.controller;
 import com.atlasrh.dto.request.LeaveDecisionRequestDTO;
 import com.atlasrh.dto.response.LeaveRequestResponseDTO;
 
-import com.atlasrh.service.ManagerService;
-import com.atlasrh.service.impl.ManagerServiceImpl;
+import com.atlasrh.impl.ManagerServiceImpl;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;

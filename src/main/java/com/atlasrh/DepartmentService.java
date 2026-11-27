@@ -1,4 +1,4 @@
-package com.atlasrh.service;
+package com.atlasrh;
 
 import java.util.List;
 

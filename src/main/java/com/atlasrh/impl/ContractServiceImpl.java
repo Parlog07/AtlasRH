@@ -1,4 +1,4 @@
-package com.atlasrh.service.impl;
+package com.atlasrh.impl;
 
 import com.atlasrh.dto.request.ContractRequestDTO;
 import com.atlasrh.dto.response.ContractResponseDTO;
@@ -10,7 +10,7 @@ import com.atlasrh.exception.ResourceNotFoundException;
 import com.atlasrh.mapper.ContractMapper;
 import com.atlasrh.repository.ContractRepository;
 import com.atlasrh.repository.EmployeeRepository;
-import com.atlasrh.service.ContractService;
+import com.atlasrh.ContractService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;

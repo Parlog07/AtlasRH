@@ -5,7 +5,7 @@ import com.atlasrh.dto.response.EmployeeSeniorityResponseDTO;
 import com.atlasrh.dto.response.LeaveBalanceResponseDTO;
 import com.atlasrh.dto.response.LeaveRequestResponseDTO;
 import com.atlasrh.entity.enums.LeaveStatus;
-import com.atlasrh.service.EmployeeLeaveService;
+import com.atlasrh.EmployeeLeaveService;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;

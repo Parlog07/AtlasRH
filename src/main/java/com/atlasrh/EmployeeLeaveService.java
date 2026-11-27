@@ -1,4 +1,4 @@
-package com.atlasrh.service;
+package com.atlasrh;
 
 import com.atlasrh.dto.request.LeaveRequestCreateDTO;
 import com.atlasrh.dto.response.EmployeeSeniorityResponseDTO;

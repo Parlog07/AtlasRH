@@ -2,7 +2,7 @@ package com.atlasrh.controller;
 
 import com.atlasrh.dto.request.EmployeeRequestDTO;
 import com.atlasrh.dto.response.EmployeeResponseDTO;
-import com.atlasrh.service.EmployeeService;
+import com.atlasrh.EmployeeService;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.validation.Valid;
